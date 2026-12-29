@@ -7,7 +7,7 @@ I help turn business and operational problems into practical technology solution
 ## How I work
 
 - **Understand the problem first.** Work with business and operational stakeholders to clarify the need, then write it down as functional requirements, workflows and integration designs.
-- **Evaluate options and design the solution.** Weigh technology choices against the business need, then design and integrate enterprise systems across cloud, security and data layers.
+- **Design the solution.** Turn business needs into solution designs and system integration designs, building on hands-on experience in enterprise systems, cloud and security.
 - **Deliver with the team.** Act as the link between stakeholders and engineers; coordinate Agile/Scrum delivery, user acceptance testing, change management and deployment readiness.
 - **Stay honest about results.** I label what is built, what is a proof of concept and what is only tested on synthetic data.
 
