@@ -2,7 +2,7 @@
 
 **Technology Consulting | Digital Transformation | Enterprise Technology Solutions | Singapore**
 
-I help turn business and operational problems into practical technology solutions. I have four years of experience in enterprise technology delivery: gathering requirements, designing and integrating systems, coordinating engineering teams and getting solutions accepted by the business. I am building on that foundation toward Technology Consultant and Associate Consultant roles in digital transformation, enterprise solutions and applied AI.
+I help turn business and operational problems into practical technology solutions. I have four years of experience in enterprise technology delivery: gathering requirements, designing and integrating systems, coordinating engineering teams and getting solutions accepted by the business. In my current role I work on a global manufacturing quality management system, translating manufacturing and quality operational requirements into system functionality, workflows and integration specifications. I am building on that foundation toward Technology Consultant and Associate Consultant roles in digital transformation, enterprise solutions and applied AI.
 
 ## How I work
 
